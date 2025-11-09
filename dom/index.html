@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Buscador de Clima</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #00b4d8, #0077b6);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      margin: 0;
+      padding: 20px;
+    }
+
+    h1 {
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    .buscador {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    input {
+      padding: 10px;
+      border-radius: 8px;
+      border: none;
+      outline: none;
+      width: 200px;
+    }
+
+    button {
+      background-color: #00b4d8;
+      border: none;
+      border-radius: 8px;
+      padding: 10px 15px;
+      cursor: pointer;
+      font-weight: bold;
+      color: white;
+      transition: background 0.3s;
+    }
+
+    button:hover {
+      background-color: #0096c7;
+    }
+
+    .resultado {
+      background: rgba(255, 255, 255, 0.15);
+      border-radius: 15px;
+      padding: 20px;
+      text-align: center;
+      width: 250px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+      display: none;
+      animation: fadeIn 0.6s ease-in-out;
+    }
+
+    .icono {
+      width: 80px;
+      height: 80px;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🌦️ Buscador de Clima</h1>
+
+  <div class="buscador">
+    <input type="text" id="ciudadInput" placeholder="Escribe una ciudad">
+    <button id="buscarBtn" onclick="buscarClima()">Buscar</button>
+  </div>
+  <div id="resultado" class="resultado"></div>
+</body>
+
+<script src="./script.js"></script>
+</html>

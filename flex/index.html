@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Página con Flexbox Responsive</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <!-- HEADER -->
+  <header class="header">
+    <h1>Mi Sitio con Flexbox</h1>
+    <!-- Botón de menú hamburguesa -->
+    <button id="menu-toggle" class="menu-btn">
+      ☰
+    </button>
+  </header>
+
+  <!-- CONTENEDOR PRINCIPAL -->
+  <div class="container">
+    <aside class="sidebar" id="sidebar">
+      <h2>Menú</h2>
+      <ul>
+        <li><a href="#">Inicio</a></li>
+        <li><a href="#">Proyectos</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">Contacto</a></li>
+      </ul>
+    </aside>
+
+    <main class="main">
+      <section class="intro">
+        <h2>Bienvenido</h2>
+        <p>Esta página está diseñada usando Flexbox con un menú responsive.</p>
+      </section>
+
+      <section class="cards">
+        <div class="card">HTML</div>
+        <div class="card">CSS</div>
+        <div class="card">JavaScript</div>
+      </section>
+    </main>
+  </div>
+
+  <footer class="footer">
+    <p>© 2025 - Creado con ❤️ y Flexbox</p>
+  </footer>
+
+  <!-- Archivo JS separado -->
+  <script src="menu.js"></script>
+</body>
+</html>
+ 

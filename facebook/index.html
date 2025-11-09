@@ -1,0 +1,85 @@
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>E-Book</title>
+        <style>
+            body {
+                margin: 0;
+                font-family: Arial, sans-serif;
+            }
+            .top-bar {
+                background-color: #4267B2;
+                color: white;
+                padding: 10px;
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+            }
+            .top-bar input[type="text"] {
+                width: 50%;
+                padding: 5px;
+                border: none;
+                border-radius: 5px;
+            }
+            .side-menu {
+                position: fixed;
+                top: 50px;
+                width: 200px;
+                height: calc(100% - 50px);
+                background-color: #f0f2f5;
+                padding: 10px;
+                box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+            }
+            .side-menu.left {
+                left: 0;
+            }
+            .side-menu.right {
+                right: 0;
+            }
+            .content {
+                margin: 50px 210px;
+                padding: 20px;
+            }
+        </style>
+    </head>
+    <div class="top-bar" style="position: fixed; top: 0; width: 100%; z-index: 1000;">    <span>E-Book</span>
+        <div style="flex-grow: 1; display: flex; justify-content: center;">
+         <input type="text" placeholder="Search...">
+        </div>
+        <div style="display: flex; gap: 10px; align-items: center;">
+          <span>&#127968;</span> <!-- Home Icon -->
+           <span>&#128100;</span> <!-- User Icon -->
+         <span>&#128250;</span> <!-- TV Icon -->
+        <span>&#128276;</span> <!-- Notifications Icon -->
+            </div>
+            </div>
+            <div class="side-menu left">
+            <button style="width: 100%; padding: 15px; margin-bottom: 10px; font-size: 16px;">Profile</button>
+            <button style="width: 100%; padding: 15px; margin-bottom: 10px; font-size: 16px;">Settings</button>
+            </div>
+    <div class="side-menu right">
+        <button style="width: 100%; padding: 15px; margin-bottom: 10px; font-size: 16px;">Notifications</button>
+        <button style="width: 100%; padding: 15px; margin-bottom: 10px; font-size: 16px;">Messages</button>
+        <button style="width: 100%; padding: 15px; margin-bottom: 10px; font-size: 16px;">Logout</button>
+    </div>
+    <div class="content">
+        <h1>Welcome to E-Book</h1>
+        <p>This is the main content area.</p>
+    </div>
+    <main class="main-content" style="display: flex; gap: 20px; flex-wrap: wrap; justify-content: center; padding: 20px;">
+        <div class="card" style="width: 300px; border: 1px solid #ddd; border-radius: 10px; box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); padding: 15px; background-color: white; display: flex; flex-direction: column; justify-content: flex-end;">
+            <img src="https://i.pinimg.com/736x/a1/0d/52/a10d5263aa7788ea084b33a1cc7a9741.jpg" alt="Imagen 1" style="width: 100%; border-radius: 10px 10px 0 0; align-self: flex-end;">
+        </div>
+
+        <div class="card" style="width: 300px; border: 1px solid #ddd; border-radius: 10px; box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); padding: 15px; background-color: white;">
+            <img src="https://i.pinimg.com/736x/19/7d/87/197d87443421f01681c7c5b2f530b3f6.jpg" alt="Imagen 2" style="width: 100%; border-radius: 10px 10px 0 0;">
+        </div>
+
+        <div class="card" style="width: 300px; border: 1px solid #ddd; border-radius: 10px; box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); padding: 15px; background-color: white;">
+            <video src="https://v1.pinimg.com/videos/mc/expMp4/7e/1a/e8/7e1ae8a824e0a94a7c2b4ae2f1602a2c_t3.mp4" controls style="width: 100%; border-radius: 10px 10px 0 0;"></video>    
+        </div>
+    </main>
+    </body>
+    </html>

@@ -1,0 +1,93 @@
+<!doctype html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100 flex items-center justify-center min-h-screen">
+  <div class="">
+    <h1 class="text-3xl font-bold text-center text-gray-800 mb-6">Games Proyectos</h1>
+
+    <section class="space-y-4 max-w-md w-full bg-white p-6 rounded-lg shadow-md">
+      <div class="flex">
+         <h2 class="text-xl font-semibold text-blue-700 mr-2">Adivina el número 1-100</h2>
+        <div class="flex rounded-full bg-blue-300">
+          <p class="ml-2">life</p> 
+          <img src="./corazon.png" width="20px" class="ml-2 mr-1"  alt="">
+          <span class="mr-2" id="life">3</span>
+        </div>
+      </div>
+
+      <div>
+        <p class="text-gray-600" id="resultado">Ingresa un numero:</p>
+        </p>
+      </div>
+
+      <div class="space-y-2">
+        <div>
+          <p class="text-sm text-gray-600">Ingresar Número:</p>
+        </div>
+        <div class="flex items-center space-x-2">
+          <input type="number" id="NumberInUser" placeholder="Ingresa un número entre el 0-10"
+            class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+          <button onclick="adivinaNumero()"
+            class="px-4 py-2 bg-blue-500 text-white rounded-lg hover:bg-blue-600 focus:outline-none">Try</button>
+        </div>
+      </div>
+    </section>
+  </div>
+</body>
+
+<script>
+
+  let numeroadivinar = Math.floor(Math.random() * 100) + 1; // Genera un número aleatorio entre 1 y 10
+  let userInput = document.getElementById("NumberInUser").value;
+  let lifeText = document.getElementById("life");
+  let resulado = document.getElementById("resultado");
+  let life = 3;
+
+
+
+  function adivinaNumero() {
+    userInput = parseInt(document.getElementById("NumberInUser").value, 10);
+
+    //validaciones
+    if (userInput === numeroadivinar) {
+      resulado.innerText=`${userInput} - ¡Has adivinado el número!`
+    } else {
+      
+      if (numeroadivinar > userInput) {
+        resulado.innerText=`${userInput} no es el número a adivinar, es un nuumero mas arriba`
+      }else{
+        resulado.innerText=`${userInput} no es el número a adivinar, es un nuumero mas anajo`
+      }
+      
+    }
+    life--;
+    lifeText.innerText=life
+
+
+    // userInput !== numeroadivinar ? console.log(`${userInput} no es el número a adivinar, intenta otra vez`)
+    // : console.log(`${userInput} ¡Has adivinado el número en ${intentos} intentos!`); break; // Sale del bucle si el número es correcto;
+
+    // Si alcanza los 3 intentos, reinicia el juego
+    if (life === 0) {
+      resulado.innerText="Intentos agotados. ¡Inténtalo de nuevo!"
+      resetNumero();
+    }
+  }
+
+
+  function resetNumero() {
+    numeroadivinar = Math.floor(Math.random() * 100) + 1; // Genera un nuevo número aleatorio entre 1 y 10
+    life = 3; // Reinicia los intentos
+    lifeText.innerText=life
+  }
+
+
+</script>
+
+</html>

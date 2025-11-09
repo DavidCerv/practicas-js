@@ -1,0 +1,41 @@
+body {
+    background-color: #ff0000;
+    text-align: center;
+}
+
+.grid-layout{
+    height: 650px;
+    display: grid;
+    grid-template-areas: 'cabecera cabecera'
+                         'menu menu'
+                         'contenido lateral'
+                         'footer footer';
+    grid-template-rows: 20% 10% auto 10%;
+}
+.caja{
+    border: 4px solid #000000;
+    background-color: #0000ff;
+    text-align: center;     
+    padding: 20px;
+}
+.c1{
+    grid-area: cabecera;
+    background-color: lightblue;
+}
+
+.c2{
+    grid-area: menu;
+    background-color: lightgreen;
+}
+.c3{
+    grid-area: contenido;
+    background-color: lightcoral;
+}
+.c4{
+    grid-area: lateral; 
+    background-color: lightblue;
+}
+.c5{
+    grid-area: footer;
+    background-color: lightblue;
+}
